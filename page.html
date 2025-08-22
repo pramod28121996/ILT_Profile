@@ -1,0 +1,128 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Profile</title>
+    <link rel="stylesheet" href="./src/styles/styles.css" />
+  </head>
+  <body>
+    <header class="header d-flex justify-content-between align-items-center">
+      <div class="logo app-logo cursor-pointer">
+        <img src="./src/images/logo.png" alt="App Logo" />
+      </div>
+
+      <div class="header-right d-flex">
+        <div class="user-info desktop-user cursor-pointer align-items-center">
+          <img src="./src/images/user.png" alt="User" class="user-avatar" />
+          <span class="fs-14 fw-500 color-bluish-gray">Dr. John Doe</span>
+          <span class="dropdown-icon fs-12">▼</span>
+        </div>
+        <div class="mobile-user align-items-center">
+          <img src="./src/images/user.png" alt="User" class="user-avatar" />
+          <span class="hamburger">☰</span>
+        </div>
+        <img
+          src="./src/images/logo-2.png"
+          alt="Company Logo"
+          class="user-company"
+        />
+      </div>
+    </header>
+
+    <main class="container d-flex justify-content-center">
+      <form class="profile-form w-100">
+        <h1 class="form-title">Create Your Profile</h1>
+
+        <label class="form-label" for="firstName">Your Name</label>
+        <div class="form-row">
+          <div class="form-group">
+            <input
+              type="text"
+              id="firstName"
+              placeholder="First Name"
+              class="form-input"
+            />
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Last Name" class="form-input" />
+          </div>
+        </div>
+
+        <label class="form-label" for="email">Contact Details</label>
+        <div class="form-row">
+          <div class="form-group">
+            <input
+              type="email"
+              id="email"
+              placeholder="Email"
+              class="form-input"
+            />
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Mobile No" class="form-input" />
+          </div>
+        </div>
+
+        <label class="form-label" for="role">Select Primary Role</label>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="role">Role</label>
+            <select id="role" class="form-input">
+              <optgroup label="Specialist">
+                <option value="owner">Owner</option>
+                <option selected value="partner">Partner</option>
+                <option value="associate">Associate</option>
+              </optgroup>
+              <optgroup label="Others">
+                <option>Hygienist</option>
+                <option>Practice Success Director</option>
+                <option>Strategic Growth Partner</option>
+                <option>Treatment Consultant</option>
+                <option>Custom Role</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="specialty">Specialty Type</label>
+            <select id="specialty" class="form-input">
+              <option>Select</option>
+              <option>Finance</option>
+              <option>Healthcare</option>
+              <option>Technology</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-checkbox">
+          <input type="checkbox" id="producer" />
+          <label for="producer" class="color-fff cursor-pointer"
+            >Is this user a producer?</label
+          >
+        </div>
+
+        <label class="form-label" for="location">Select Location</label>
+        <div class="form-row">
+          <div class="form-group">
+            <select class="form-input" id="location">
+              <option>Select</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <select class="form-input">
+              <option>Select</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-buttons">
+          <button type="button" class="btn btn-cancel cursor-pointer">
+            Cancel
+          </button>
+          <button type="submit" class="btn btn-submit cursor-pointer">
+            Submit
+          </button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

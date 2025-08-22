@@ -1,0 +1,267 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.header {
+  padding: 10px 10px;
+  background: #fff;
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.dropdown-icon {
+  margin-left: 6px;
+  color: #444;
+}
+
+.desktop-user {
+  gap: 8px;
+  margin-right: 30px;
+}
+
+.user-company {
+  height: 48px;
+}
+
+.mobile-user {
+  display: none;
+  gap: 12px;
+}
+
+.hamburger {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.container {
+  padding: 10px 10px;
+}
+
+.profile-form {
+  background: #2b414f;
+  padding: 32px;
+  border-radius: 8px;  
+}
+
+.user-info {
+  display: flex;
+}
+
+.form-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 24px;
+  color: #fff;
+}
+
+.form-label {
+  display: block;
+  margin: 24px 0 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #c6b98b;
+}
+
+.form-row {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: #fff;
+}
+
+.form-input {
+  padding: 12px 16px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  background: #1e2d36;
+  color: #fff;
+  font-size: 14px;
+}
+
+.form-input::placeholder {
+  color: #999;
+}
+
+.form-checkbox {
+  margin: 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-checkbox input[type="checkbox"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #888;
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.form-checkbox input[type="checkbox"]:hover {
+  border-color: #d4af37; /* gold hover */
+}
+
+.form-checkbox input[type="checkbox"]:checked {
+  background: #d4af37;
+  border-color: #d4af37;
+}
+
+.form-checkbox input[type="checkbox"]:checked::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0px;
+  width: 5px;
+  height: 10px;
+  border: solid #1e2d36;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.btn {
+  padding: 10px 24px;
+  font-size: 14px;
+  border-radius: 8px;
+  min-width: 200px;
+}
+
+.btn-cancel {
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+}
+
+.btn-submit {
+  background: #295bff;
+  border: none;
+  color: #fff;
+}
+
+.form-input optgroup {
+  font-weight: 600;
+  font-size: 12px;
+  color: #aaa;
+  padding: 4px 0;
+}
+
+.form-input option {
+  padding: 8px 12px;
+  background: #1e2d36;
+  color: #fff;
+}
+
+/* Some Common CSS */
+.d-flex {
+  display: flex;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.justify-content-between {
+  justify-content: space-between;
+}
+.justify-content-center {
+  justify-content: center;
+}
+.align-items-center {
+  align-items: center;
+}
+.fs-14 {
+  font-size: 14px;
+}
+.fs-12 {
+  font-size: 12px;
+}
+.fw-500 {
+  font-weight: 500;
+}
+.color-bluish-gray {
+  color: "#1e2d36";
+}
+.color-fff {
+  color: #fff;
+}
+.w-100 {
+  width: 100%;
+}
+
+/* Responsive For Mobile and Tablet */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: row;
+    padding: 16px;
+  }
+
+  .profile-form {
+    padding: 24px;
+  }
+
+  .user-info {
+    display: none;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .form-buttons {
+    gap: 12px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .btn {
+    width: 100%;
+    min-width: 0px;
+  }
+  .profile-form {
+    height: 100%;
+  }
+  .desktop-user,
+  .user-company {
+    display: none;
+  }
+
+  .mobile-user {
+    display: flex;
+  }
+  .app-logo img {
+    height: 40px;
+  }
+}
